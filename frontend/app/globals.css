@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* Brand accent variables */
+:root {
+  --brand-pink: #ff4da6;
+  --brand-pink-50: #fff0f6;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-semibold text-white;
+  background: var(--brand-pink);
+}
+
+.card-accent {
+  background: linear-gradient(90deg, rgba(255,77,166,0.06), rgba(0,0,0,0));
+}
