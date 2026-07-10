@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: grow-assgn-backend
+    env: docker
+    dockerfilePath: backend/Dockerfile
+    repoBranch: main
+    autoDeploy: true
+    serviceDetails:
+      envVars:
+        - key: OPENAI_API_KEY
+          fromSecret: OPENAI_API_KEY
+        - key: PORT
+          value: "5000"
+  - type: web
+    name: grow-assgn-frontend
+    env: docker
+    dockerfilePath: frontend/Dockerfile
+    repoBranch: main
+    autoDeploy: true
+    serviceDetails:
+      envVars:
+        - key: NEXT_PUBLIC_API_URL
+          value: "https://<your-backend-host>.onrender.com"

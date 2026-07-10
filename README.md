@@ -48,6 +48,15 @@ The frontend will connect to the backend at `http://localhost:5000` by default.
   - `NEXT_PUBLIC_API_URL=https://your-backend-host.com`
 - If you use `frontend/.env`, update `NEXT_PUBLIC_API_URL` to your live backend URL.
 
+## Render deployment (optional)
+
+You can also deploy both services on Render using the included `render.yaml` manifest. It defines a backend and a frontend Docker service and is ready to import from the repo.
+
+- Backend service root: `backend`
+- Frontend service root: `frontend`
+- The frontend Dockerfile will build the Next.js app and run it with `npm run start`.
+- Set `OPENAI_API_KEY` in Render as a secret for the backend.
+
 ## Verification
 
 - Frontend build: `cd frontend && npm run build`
